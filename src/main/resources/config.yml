@@ -1,0 +1,40 @@
+combat:
+  duration: 15
+  actionbar-update-ticks: 5
+  actionbar-message: "&c&l⚔ You are in combat now ⚔ &8» &e%time%s"
+  bossbar-title: "&c&lCOMBAT EXPIRES IN: &f%time%s"
+
+grace-period:
+  enabled: true
+  duration-minutes: 15
+  remove-on-attack: true
+
+economy:
+  enabled: true
+  kill-reward: 1500
+  death-penalty: 500
+  assist-reward: 500
+  assist-damage-threshold: 30.0
+  anti-farm-cooldown-minutes: 10
+
+combat-restrictions:
+  block-commands: true
+  allowed-commands:
+    - "/shop"
+  allow-ender-pearls: true
+  block-region-entry: true
+
+messages:
+  combat-start: "&c⚔ &lYou are now in combat!"
+  combat-end: "&a✔ &lYou are no longer in combat."
+  grace-period-active: "&a✔ PvP protection active for %time% more."
+  grace-period-removed: "&c⚔ PvP protection removed - you attacked a player!"
+  grace-period-disabled: "&a✔ PvP protection manually disabled."
+  npc-no-tag: "&7You cannot combat tag NPCs."
+  command-blocked: "&cYou cannot use commands while in combat!"
+  region-blocked: "&cYou cannot enter safe zones while in combat!"
+  combat-logout: "&c%player% logged out during combat and died!"
+  pvp-enabled: "&a&lPvP ENABLED! &7You can now attack and be attacked."
+  pvp-disabled: "&c&lPvP DISABLED! &7You can no longer attack or be attacked."
+  pvp-attacker-disabled: "&cYou have PvP disabled! You cannot attack others."
+  pvp-victim-disabled: "&cThat player has PvP disabled!"

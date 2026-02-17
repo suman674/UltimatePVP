@@ -1,0 +1,23 @@
+name: UltimatePvP
+version: ${project.version}
+main: com.ultimatepvp.UltimatePvP
+api-version: '1.21'
+author: UltimatePvP Team
+softdepend: [Vault, WorldGuard, Citizens]
+
+commands:
+  pvp:
+    description: Main PvP command
+    usage: /pvp <stats|top|enable>
+    aliases: [combat]
+  shop:
+    description: Shop command (allowed during combat)
+    usage: /shop
+
+permissions:
+  ultimatepvp.toggle:
+    description: Toggle PvP status
+    default: true
+  ultimatepvp.admin:
+    description: Admin permissions
+    default: op
